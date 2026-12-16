@@ -96,7 +96,7 @@ export interface GalleryItem {
   id: string;
   title: string;
   category: 'Campus' | 'Sports' | 'Academics' | 'Events' | 'Batches' | 'National' | 'RepublicDay' | 'IndependenceDay';
-  year: string;
+  year?: string;
   image: string;
   caption: string;
 }
