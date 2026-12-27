@@ -28,7 +28,6 @@ export const Navbar: React.FC<NavbarProps> = ({
     { label: t.nav.facilities, href: '#facilities', key: 'facilities' },
     { label: t.nav.toppers, href: '#toppers', key: 'toppers' },
     { label: t.nav.pride, href: '#pride', key: 'pride' },
-    { label: t.nav.faculty, href: '#faculty', key: 'faculty' },
     { label: t.nav.achievements, href: '#achievements', key: 'achievements' },
     { label: t.nav.gallery, href: '#gallery', key: 'gallery' },
     { label: t.nav.admissions, href: '#admissions', key: 'admissions' },

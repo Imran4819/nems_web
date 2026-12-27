@@ -13,7 +13,6 @@ export const Footer: React.FC = () => {
     { label: t.nav.admissions, href: '#admissions' },
     { label: t.nav.facilities, href: '#facilities' },
     { label: t.nav.achievements, href: '#achievements' },
-    { label: t.nav.faculty, href: '#faculty' },
   ];
 
   const policyLinks = [

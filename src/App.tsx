@@ -9,7 +9,6 @@ import { AcademicsSection } from './components/sections/AcademicsSection';
 import { FacilitiesSection } from './components/sections/FacilitiesSection';
 import { StudentToppersSection } from './components/sections/StudentToppersSection';
 import { OurPrideSection } from './components/sections/OurPrideSection';
-import { FacultySection } from './components/sections/FacultySection';
 import { AchievementsSection } from './components/sections/AchievementsSection';
 import { GallerySection } from './components/sections/GallerySection';
 import { TestimonialsSection } from './components/sections/TestimonialsSection';
@@ -31,7 +30,6 @@ function AppContent() {
     'facilities',
     'toppers',
     'pride',
-    'faculty',
     'achievements',
     'gallery',
     'admissions',
@@ -63,7 +61,6 @@ function AppContent() {
         <FacilitiesSection />
         <StudentToppersSection />
         <OurPrideSection />
-        <FacultySection />
         <AchievementsSection />
         <GallerySection />
         <TestimonialsSection />

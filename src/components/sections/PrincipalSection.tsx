@@ -33,7 +33,7 @@ export const PrincipalSection: React.FC = () => {
       title: t.leadership.rolePrincipal,
       designation: t.leadership.desigPrincipal,
       message: t.leadership.msgPrincipal,
-      image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
+      image: '/assets/images/nems-principal.jpg',
     },
   ];
 
