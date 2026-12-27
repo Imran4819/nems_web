@@ -11,7 +11,6 @@ export const NAV_LINKS: NavLink[] = [
   { label: 'Facilities', href: '#facilities' },
   { label: 'SSC Results', href: '#toppers' },
   { label: 'Our Pride', href: '#pride' },
-  { label: 'Faculty', href: '#faculty' },
   { label: 'Achievements', href: '#achievements' },
   { label: 'Gallery', href: '#gallery' },
   { label: 'Admissions', href: '#admissions' },
@@ -25,7 +24,6 @@ export const FOOTER_QUICK_LINKS: NavLink[] = [
   { label: 'Admission Documents & Criteria', href: '#admissions' },
   { label: 'Digital AV Hall & Science Labs', href: '#facilities' },
   { label: 'Scout-Guide & MCC Activities', href: '#achievements' },
-  { label: 'Experienced Faculty Mentors', href: '#faculty' },
 ];
 
 export const FOOTER_POLICY_LINKS: NavLink[] = [

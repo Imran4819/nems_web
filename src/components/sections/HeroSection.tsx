@@ -23,16 +23,22 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenAdmissionModal }
       style={{
         position: 'relative',
         backgroundColor: 'var(--color-navy-dark)',
-        backgroundImage: `linear-gradient(to right, rgba(7, 21, 39, 0.92) 0%, rgba(11, 37, 69, 0.82) 55%, rgba(11, 37, 69, 0.65) 100%), url('/assets/images/Indian%20School%20Assembly%20Ceremony.png')`,
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
         marginTop: '-72px',
-        paddingTop: 'calc(5.5rem + 72px)',
         paddingBottom: '5.5rem',
         color: '#FFFFFF',
         overflow: 'hidden',
       }}
     >
+      <div
+        className="hero-banner-bg"
+        style={{
+          backgroundImage: `linear-gradient(to right, rgba(7, 21, 39, 0.92) 0%, rgba(11, 37, 69, 0.80) 55%, rgba(11, 37, 69, 0.58) 100%), url('/assets/images/nems-hero-building.jpg')`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center bottom',
+          paddingTop: 'calc(5.5rem + 72px)',
+          paddingBottom: '3.5rem',
+        }}
+      >
       <div className="container" style={{ position: 'relative', zIndex: 2 }}>
         <div style={{ maxWidth: '820px' }}>
           {/* Accent Gold Badge: Allied Education Society */}
@@ -135,11 +141,12 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenAdmissionModal }
           </div>
         </div>
       </div>
+      </div>
 
       {/* Floating Key Metrics Ribbon */}
       <div
         style={{
-          marginTop: '3.5rem',
+          marginTop: 0,
           borderTop: '1px solid rgba(255, 255, 255, 0.12)',
           borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
           backgroundColor: 'rgba(7, 21, 39, 0.7)',
@@ -184,8 +191,11 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onOpenAdmissionModal }
         @media (max-width: 600px) {
           #home {
             margin-top: -68px !important;
-            padding-top: calc(4rem + 68px) !important;
             padding-bottom: 3rem !important;
+          }
+          .hero-banner-bg {
+            padding-top: calc(4rem + 68px) !important;
+            padding-bottom: 2.5rem !important;
           }
         }
         @media (max-width: 576px) {

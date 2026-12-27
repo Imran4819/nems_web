@@ -65,6 +65,7 @@ export const FacilitiesSection: React.FC = () => {
                     width: '100%',
                     height: '100%',
                     objectFit: 'cover',
+                    objectPosition: facility.id === 'transport' ? 'center 74%' : 'center',
                     transition: 'transform 0.4s ease',
                   }}
                   onMouseEnter={(e) => (e.currentTarget.style.transform = 'scale(1.05)')}

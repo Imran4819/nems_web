@@ -102,7 +102,7 @@ export const LEADERSHIP_DESKS: TrusteeLeader[] = [
     designation: 'National English Medium School, Sangamner',
     message:
       'Welcome to NEMS Sangamner. We strive to bring out the natural genius in every child through digital smart classrooms, personal mentoring, spoken English fluency, and vibrant extracurricular pursuits.',
-    image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
+    image: '/assets/images/nems-principal.jpg',
   },
 ];
 
@@ -114,7 +114,7 @@ export const PRINCIPAL_INFO = {
     'Education is not merely the memorizing of facts, but the training of the mind to think, question, and serve society with integrity.',
   welcomeMessage:
     'Under the stewardship of Allied Education Society, NEMS Sangamner has consistently achieved 100% SSC board results while developing well-rounded personalities through Scout & Guide, sports, and competitive scholarship coaching.',
-  image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
+  image: '/assets/images/nems-principal.jpg',
 };
 
 export const INSTITUTIONAL_HIGHLIGHTS = [
@@ -263,7 +263,7 @@ export const FACILITIES: Facility[] = [
     badge: 'Physical Discipline',
     description: 'Expansive outdoor grounds for athletics, cricket, volleyball, kho-kho, kabaddi, alongside drill parades, Scout-Guide, and MCC drills.',
     iconName: 'Trophy',
-    image: 'https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=800&q=80',
+    image: '/assets/images/nems-sports-ground.jpg',
     features: ['Scout & Guide discipline troops', 'Maharashtra Cadet Corps (MCC) training', 'Annual sports festival & athletic meets'],
   },
   {
@@ -272,7 +272,7 @@ export const FACILITIES: Facility[] = [
     badge: 'Secure Commute',
     description: 'Safe and dependable school transport vans and buses covering Sangamner city and surrounding rural/suburban localities.',
     iconName: 'Bus',
-    image: 'https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?auto=format&fit=crop&w=800&q=80',
+    image: '/assets/images/nems-school-bus.jpg',
     features: ['Comprehensive Sangamner routes', 'Experienced drivers & staff attendants', 'Strict safety protocols and gate security'],
   },
 ];
